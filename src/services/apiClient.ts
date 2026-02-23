@@ -5,7 +5,8 @@ import AsyncStorage from "@react-native-async-storage/async-storage";
 // For local development: "http://192.168.100.3:5000/api" (your machine's IP)
 // For emulator: "http://10.0.2.2:5000/api"
 // For production: your server URL
-const API_BASE_URL = "http://192.168.100.4:7000/api"; // Your machine IP
+const API_BASE_URL =
+  process.env.EXPO_PUBLIC_API_URL || "http://192.168.100.4:7000/api"; // Default to localhost if not set
 
 console.log("🚀 API Client initialized with:", API_BASE_URL);
 

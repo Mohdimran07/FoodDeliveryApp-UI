@@ -8,7 +8,7 @@ export default function App() {
   return (
     <SafeAreaProvider>
       <StripeProvider
-        publishableKey="pk_test_51T28pdCF7RHqfypV6JgDtB0njbGLsEAdhGXNQPqSYZ38uoaKT8IHws8ka2HGjthfqaEddih9kutkeKIMbrGZPFUS00LREx5yyc"
+        publishableKey={process.env.EXPO_PUBLIC_STRIPE_PUBLISHABLE_KEY || ""}
         urlScheme="firstapp"
       >
         <AuthProvider>
